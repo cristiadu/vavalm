@@ -33,9 +33,9 @@
   },
   "packageManager": "pnpm@11.9.0",
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "knip": "^6.44.0",
-    "turbo": "^2.11.10",
+    "@types/node": "^26.6.11",
+    "knip": "^6.49.0",
+    "turbo": "^2.11.13",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "workspaces": [
